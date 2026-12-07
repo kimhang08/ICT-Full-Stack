@@ -1,0 +1,92 @@
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: Arial, sans-serif;
+    padding: 60px;
+    background-color: white;
+}
+
+/* MAIN CONTAINER */
+.container {
+    display: flex;
+    gap: 100px;
+}
+
+/* HEADINGS */
+h1 {
+    color: #1764d8;
+    font-size: 35px;
+}
+
+p {
+    color: #666;
+    font-size: 20px;
+    margin-top: 15px;
+    margin-bottom: 35px;
+}
+
+/* FLEXBOX */
+.flex-container {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.box {
+    border: 5px solid;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px #ddd;
+}
+
+/* FLEXBOX BOX SIZE */
+.flex-container .box {
+    width: 270px;
+    height: 120px;
+}
+
+/* BOX COLORS */
+.red {
+    background-color: #ef6859;
+    border-color: #d45b4e;
+}
+
+.green {
+    background-color: #80ce91;
+    border-color: #68b77c;
+}
+
+.yellow {
+    background-color: #f7ce59;
+    border-color: #d9b449;
+}
+
+/* GRID */
+.grid-container {
+    display: grid;
+
+    grid-template-columns: 2fr 1fr;
+    grid-template-rows: 120px 120px;
+
+    gap: 25px;
+    width: 850px;
+}
+
+/* GRID BOXES */
+.grid-container .box {
+    width: 100%;
+    height: 120px;
+}
+
+/* RED BOX */
+.grid-container .red {
+    grid-column: 2;
+    grid-row: 1 / 3;
+    height: 100%;
+}

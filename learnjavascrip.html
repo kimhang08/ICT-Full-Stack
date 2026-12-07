@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+       let age=20;
+       console. log(age);
+       age = 21;
+       console.log(age);
+       console. name = "dara";
+       console. log(name);
+        
+       const studentName = "dara";
+       const score =90;
+       const isPass =true;
+      // const subjects =["html", "css", "javascript"];
+       const studentNmae = {name: "dara", score : 90 }
+       const selecetedStudent = null;
+       let result;
+
+
+       console. log(typeof studentName);
+       console. log(typeof score);
+       console. log(result);
+       //console. log(Array.isArray(subjects));
+        
+
+
+        function add(a, b){
+            return a + b;
+        }
+          console. log(add(1 ,2));
+       
+
+
+
+          let subjects = ["html", "css", "javascript"];
+          console.log(subjects[2]);
+          console.log(subjects.length);
+          
+          subjects[1] = "tailwind css";
+          console.log(subjects[1]);
+          console. log(subjects[2]);
+          console. log(subjects[0]);
+           
+
+          //objest
+
+
+          let student = {
+            name:"dara",
+            score: 90
+          };
+           console.log(student.id);
+           console.log(student["name"]);
+           student.name ="dara kao";
+           console.log(student.name);
+        
+
+           //nested object and arrays
+
+
+
+           let student2 ={
+            id:1,
+            name:"dara",
+            address: {city:"phnom penh", country:"cambodia"},
+            subjects: ["html" ,"javascript"]
+           };
+           console. log(student2.address.city);
+           console.log(student2.subjects[1]);
+
+
+           let students = [
+            {id:1, name :"dara", score:90},
+            {id:2, name :"sokpeak", score:80},
+            {id:3, name :"seyha", score:70},
+
+           ];
+             let studentNames = students.map(student => student.score);
+             console.log(studentNames);
+
+
+               const passed = students.filter(student => student.score >=90);
+               console.log(passed);
+
+
+               const found = students.find(student => student.id === 2);
+               console.log (found);
+
+
+           
+
+
+          
+    </script>
+</body>
+</html>
